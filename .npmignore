@@ -1,0 +1,13 @@
+/.bin/
+/.vscode/
+/node_modules/
+/src/
+/tests/
+.gitignore
+.npmignore
+karma.conf.js
+karma.debug.js
+package-lock.json
+rollup.config.mjs
+spec.md
+tsconfig.json

@@ -1,0 +1,25 @@
+/node_modules/
+/lib/
+/.bin/
+
+# Added by init-workspace-repos (local bootstrap safety)
+dist/
+build/
+out/
+coverage/
+*.tsbuildinfo
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+api/data/*.db*
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
